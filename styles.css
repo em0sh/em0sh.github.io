@@ -199,7 +199,7 @@ a:visited {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px 16px;
+    gap: 8px;
     font-size: 12px;
     text-transform: lowercase;
 }
